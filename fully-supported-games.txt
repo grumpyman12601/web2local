@@ -10,3 +10,4 @@ Vegas Run
 Moto X3M (https://motox3mguide.com/#play)
 Minecraft (get from the eaglercraft website)
 Any PSP game (https://github.com/snuri00/psp-web-recomp)
+Geometry Dash
